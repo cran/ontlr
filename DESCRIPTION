@@ -1,0 +1,32 @@
+Package: ontlr
+Type: Package
+Title: Access Brazil's National Transport and Logistics Observatory
+        Data
+Version: 1.1.0
+Authors@R: 
+    c(
+      person(given = "Bruno", family = "Oliveira", email = "dev.sci.space@gmail.com", role = c("aut", "cre")),
+      person("DevSciHub", role = "aut")
+    )
+Description: Provides access to the public data API of Brazil's National
+    Transport and Logistics Observatory (ONTL) <https://ontl-apim.infrasa.gov.br/>.
+    Discovers datasets through the online catalog, searches descriptions and
+    themes, inspects structural metadata, and downloads records with validated
+    equality filters and automatic pagination. Returns tabular results with
+    query provenance and reports HTTP failures and incomplete downloads explicitly.
+License: MIT + file LICENSE
+URL: https://github.com/DevSciHub/ontlr
+BugReports: https://github.com/DevSciHub/ontlr/issues
+Depends: R (>= 3.6.0)
+Imports: httr, jsonlite, dplyr, tibble, digest
+Suggests: testthat (>= 3.1.7), knitr, rmarkdown
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2026-11-17 16:32:53 UTC; devsc
+Author: Bruno Oliveira [aut, cre],
+  DevSciHub [aut]
+Maintainer: Bruno Oliveira <dev.sci.space@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-11 13:42:06 UTC
